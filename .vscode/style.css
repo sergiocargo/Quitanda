@@ -277,3 +277,81 @@ footer p {
     margin-bottom: 0.5rem;
     color: #fff;
 }
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4A148C;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.navbar .menu a {
+  color: #fff;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.carrinho-icon {
+  cursor: pointer;
+}
+
+/* Hero / categorias */
+.hero-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.categoria-card {
+  flex: 1 1 calc(33.333% - 20px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categoria-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.categoria-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.categoria-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Footer */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  background: #222;
+  color: #fff;
+  padding: 20px;
+}
+
+.footer-social a {
+  color: #fff;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  text-decoration: underline;
+}
